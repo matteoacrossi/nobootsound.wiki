@@ -5,13 +5,17 @@ I'm sorry to say I am a complete GitHub neophyte and have no idea what the right
 **The modified nobootsound_loginhook file looks like this:**
 
 `#!/bin/bash`
+
 `# Read the value stored in .nobootsound_logoutvol to determine the volume`
+
 `# before shutdown`
 
 `logoutvolume="/Library/LogHook/nobootsound_logoutvol"`
 
 `read val < "$logoutvolume"`
+
 `logger "Nobootsound restoring volume to previous value. % volume: $val"`
+
 `osascript -e "set volume output volume $val --100%"`
 
 **The modified nobootsound_logouthook file looks like this:**
@@ -21,11 +25,15 @@ I'm sorry to say I am a complete GitHub neophyte and have no idea what the right
 `logoutvolume="/Library/LogHook/nobootsound_logoutvol"`
 
 `# Store the volume right before shutdown`
+
 `osascript -e 'output volume of (get volume settings)' > "$logoutvolume"`
+
 `read val < "$logoutvolume"`
+
 `logger "Nobootsound. Volume muted before shutdown: $val"`
 
 `# Lower volume, so that soft sound will be played at boot`
+
 `osascript -e 'set volume output volume 5 --100%'`
 
 _If I should create a branch for this, please let me know.  I wasn't clear on whether that's the right thing to do._
