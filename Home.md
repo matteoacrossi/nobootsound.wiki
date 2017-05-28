@@ -38,7 +38,7 @@ I'm sorry to say I am a complete GitHub neophyte and have no idea what the right
 
 `osascript -e 'set volume output volume 5 --100%'`
 
-_If I should create a branch for this, please let me know.  I wasn't clear on whether that's the right thing to do._
+_If I should create a branch for this, please let me know.  I wasn't clear on whether that's the right thing to do._  This modification was developed and tested under MacOS 10.11.6 (El Capitan).
 
 To install to a non-admin account:
 * Log into the admin account you plan to use
@@ -47,4 +47,4 @@ To install to a non-admin account:
 * Start Terminal (under Applications:Utilities)
 * Use the su command to log in as an administrator.  If your admin account name is "admin", then the command would be "su admin".  You will be asked for the admin account password no matter what, but it will only work if the account name is correct.
 * From the bash prompt, change directory to the NoBootSound install folder.  If the expanded folder is on the desktop in your admin account, that would be "cd /Users/[Admin Account Name]/Desktop/nobootsound-master"
-* Still in Terminal, execute the command "sudo sh install.sh"  You will have to enter your admin account password again.
+* Still in Terminal, execute the command "sudo sh install.sh".  You will have to enter your admin account password again.
