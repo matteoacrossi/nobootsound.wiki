@@ -38,7 +38,7 @@ I'm sorry to say I am a complete GitHub neophyte and have no idea what the right
 
 `osascript -e 'set volume output volume 5 --100%'`
 
-_If I should create a branch for this, please let me know.  I wasn't clear on whether that's the right thing to do._  This modification was developed and tested under MacOS 10.11.6 (El Capitan).
+_If I should create a branch for this, please let me know.  I wasn't clear on whether that's the right thing to do._  This modification was developed and tested under MacOS 10.11.6 (El Capitan).  For laptops, changing the volume setting from 5 to 15 is recommended (5 can be very hard to hear).
 
 To install to a non-admin account:
 * Log into the admin account you plan to use
