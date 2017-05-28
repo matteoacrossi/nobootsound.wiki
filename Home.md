@@ -45,6 +45,6 @@ To install to a non-admin account:
 * Download the NoBootSound installation folder and expand it to the desktop or downloads folder _in the admin account you plan to use_
 * Switch to the non-admin account you wish to install NoBootSound into
 * Start Terminal (under Applications:Utilities)
-* Use the su command to log in as an administrator.  If your admin account name is "admin", then the command would be "su admin".  You will be asked for a password no matter what, but it will only work if the account name is correct.
-* From the bash prompt, change directory to the NoBootSound install folder.  If the expanded folder is on the desktop in your admin account, that would be "cd Users/<Admin Account Name>/Desktop/nobootsound-master"
-* Still in Terminal, execute the command "sudo sh install.sh"
+* Use the su command to log in as an administrator.  If your admin account name is "admin", then the command would be "su admin".  You will be asked for the admin account password no matter what, but it will only work if the account name is correct.
+* From the bash prompt, change directory to the NoBootSound install folder.  If the expanded folder is on the desktop in your admin account, that would be "cd /Users/[Admin Account Name]/Desktop/nobootsound-master"
+* Still in Terminal, execute the command "sudo sh install.sh"  You will have to enter your admin account password again.
